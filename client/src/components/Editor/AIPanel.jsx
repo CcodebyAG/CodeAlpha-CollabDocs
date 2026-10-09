@@ -105,7 +105,8 @@ function AIPanel({ editor, content, onClose }) {
         {loading && (
           <div className="flex flex-col items-center justify-center py-12 gap-2">
             <div className="w-6 h-6 border-4 border-purple-200 border-t-purple-600 rounded-full animate-spin" />
-            <p className="text-xs text-gray-400">Thinking...</p>
+            <p className="text-xs text-gray-400">Drafting response in 10s...
+            </p>
           </div>
         )}
 

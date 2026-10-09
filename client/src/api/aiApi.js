@@ -17,3 +17,4 @@ export const continueWriting = async (content) => {
   const response = await axiosInstance.post('/api/ai/continue', { content });
   return response.data;
 };
+
